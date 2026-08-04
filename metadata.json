@@ -1,0 +1,6 @@
+{
+  "name": "CBC & High School Grading & Progress Tracking",
+  "description": "Comprehensive CBC and High School grading, student progress tracking, automated report card generation, and automated parent email notification system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
